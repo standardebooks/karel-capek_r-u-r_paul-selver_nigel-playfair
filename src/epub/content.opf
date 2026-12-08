@@ -38,12 +38,12 @@
 		<meta property="file-as" refines="#fulltitle">R.U.R.</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Robots--Drama</dc:subject>
-		<dc:subject id="subject-2">Science fiction plays</dc:subject>
-		<dc:subject id="subject-3">Czech drama--Translations into English</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Science fiction plays</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85118663</meta>
+		<dc:subject id="subject-3">Czech drama--Translations into English</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
 		<meta property="schema:genre">Drama</meta>
